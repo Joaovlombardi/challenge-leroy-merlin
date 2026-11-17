@@ -4,7 +4,7 @@ Time: Leroy Guia.
 
 Site: https://leroy-guia-fiap.vercel.app
 
-Vídeo:
+Vídeo: https://www.youtube.com/watch?v=jAxbXgzXlh0
 
 Integrantes:
 
@@ -14,6 +14,6 @@ Integrantes:
 - João Vitor Lombardi Hayashi - RM 563329
 - Maria Eduarda Santos Pedro - RM 566546
 
-O pacote final está em `Leroy-Guia-entrega.zip`. Ele contém o PDF com os dados acima e o campo de vídeo em branco, além de `Leroy-Guia-codigo.zip`, com o projeto sem `node_modules`, `target`, builds e arquivos `.env`.
+O pacote final está em `Leroy-Guia-entrega.zip`. Ele contém o PDF com os dados acima e `Leroy-Guia-codigo.zip`, com o projeto sem `node_modules`, `target`, builds e arquivos `.env`.
 
-Para regenerar os arquivos no Windows, instale `reportlab` (`python -m pip install reportlab`) e rode `python entrega/gerar_entrega.py` na raiz do projeto. Preencha o link do vídeo, confira se está público e tem no máximo 3 minutos antes do envio à FIAP.
+Para regenerar os arquivos no Windows, instale `reportlab` (`python -m pip install reportlab`) e rode `python entrega/gerar_entrega.py` na raiz do projeto. Confira se o vídeo está público e tem no máximo 3 minutos antes do envio à FIAP.
